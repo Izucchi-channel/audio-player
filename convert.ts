@@ -7,7 +7,7 @@
 import { spawnSync } from 'node:child_process'
 import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { FPS, MAX_LIST_ITEMS, TONE_PEAK, qualityFor, quantize } from '../src/spec.ts'
+import { FPS, MAX_LIST_ITEMS, TONE_PEAK, qualityFor, quantize } from './spec.ts'
 
 // ---- 引数 ----------------------------------------------------------------
 const args = process.argv.slice(2)
